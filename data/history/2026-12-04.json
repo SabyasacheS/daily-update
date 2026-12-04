@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-04",
+  "quotes": {
+    "SpaceX": {
+      "price": 138.74000549316406,
+      "change_pct": -0.8078856534431824
+    },
+    "Beema": {
+      "price": 4.679999828338623,
+      "change_pct": 0.0
+    },
+    "Blaize": {
+      "price": 0.16500000655651093,
+      "change_pct": -4.62426978923814
+    },
+    "CVC Capital Partners": {
+      "price": 14.880000114440918,
+      "change_pct": 0.40486113935382834
+    }
+  },
+  "valuations": {
+    "SpaceX": "NA",
+    "Beema": "NA",
+    "Blaize": "NA",
+    "CVC Capital Partners": "NA",
+    "Arini Capital Management": "NA",
+    "Deutsche ReGas": "NA",
+    "Figure AI": "USD 39bn",
+    "Firefly": "AUD 3bn",
+    "AIP": "NA",
+    "Aligned Data Centers": "c. USD 40bn",
+    "Altera": "USD 8.75bn",
+    "Anthropic": "USD 1tn",
+    "Binance": "NA",
+    "Campus AI": "NA",
+    "Databricks": "USD 190bn",
+    "Isomorphic Labs": "NA",
+    "Khazna": "c. USD 5.5bn",
+    "OpenAI": "USD 167bn",
+    "SSI": "USD 32bn",
+    "TikTok US": "c. USD 14bn",
+    "Vantage Data Centers NA": "NA",
+    "Blackstone": "NA",
+    "Golden Gate Ventures": "NA",
+    "Goldman Sachs": "NA",
+    "Blue Owl": "NA",
+    "HGGC": "NA",
+    "Lexington Partners": "NA",
+    "Vista Equity Partners": "NA",
+    "Coller Capital": "NA",
+    "Citadel": "NA",
+    "Golub Capital": "NA",
+    "Neuberger Berman": "NA",
+    "BlackRock": "NA",
+    "Ares": "NA",
+    "Monroe Capital": "NA",
+    "Morgan Stanley": "NA",
+    "Ardian": "NA",
+    "Hamilton Lane": "NA",
+    "RedBird": "NA",
+    "Qatar Insurance Company": "NA",
+    "Commercial Bank of Qatar": "NA"
+  },
+  "items": {
+    "SpaceX": [
+      "9099ef351a67",
+      "5ab7683515d4",
+      "b2fac8d144f3",
+      "36eb1f3a56ad"
+    ],
+    "Beema": [],
+    "Blaize": [
+      "b6a82bfc61ed",
+      "ea8fcd555a3f",
+      "f12d3bbb8274",
+      "14abb00007d1",
+      "74c2adb01555"
+    ],
+    "CVC Capital Partners": [
+      "ab03eadc0674",
+      "27f9434e2602",
+      "057c2d4e04e4",
+      "d0481e86264d",
+      "7de880aff0e0",
+      "15a5cb6183f9"
+    ],
+    "Arini Capital Management": [
+      "0f3b0dc921ae"
+    ],
+    "Deutsche ReGas": [],
+    "Figure AI": [],
+    "Firefly": [],
+    "AIP": [],
+    "Aligned Data Centers": [
+      "4ebb2674a57f"
+    ],
+    "Altera": [
+      "8312abf0dc85",
+      "f74c8d34000b"
+    ],
+    "Anthropic": [
+      "1a7f01fe22c9",
+      "ffbb63634a7c",
+      "172fd48ba912",
+      "a3541fbdd2a5",
+      "f7aa90b441ff"
+    ],
+    "Binance": [
+      "cfc7ab209b3f",
+      "bb4899904ff7",
+      "079d2bcf72b4",
+      "0bcbb9b6580c"
+    ],
+    "Campus AI": [],
+    "Databricks": [
+      "9a1d0a631c83",
+      "829babdf52d7",
+      "4efdd24b5361"
+    ],
+    "Isomorphic Labs": [],
+    "Khazna": [],
+    "OpenAI": [
+      "e76de4f4e9be",
+      "15bb48996cac",
+      "d51f3e1d06bc",
+      "58c673d6d06f",
+      "fff0cae98ef8",
+      "f8d38d379f8e"
+    ],
+    "SSI": [],
+    "TikTok US": [
+      "aa6b1adda1c1",
+      "8723144acb97"
+    ],
+    "Vantage Data Centers NA": [],
+    "Blackstone": [
+      "b1754a37f36e",
+      "6b7baef7c9ee"
+    ],
+    "Golden Gate Ventures": [],
+    "Goldman Sachs": [
+      "a78e6b8bba82",
+      "e875f62eabd4",
+      "4c7df4107057"
+    ],
+    "Blue Owl": [
+      "b42871bb1ffc",
+      "a3b7f85409b2"
+    ],
+    "HGGC": [
+      "cd97c4b1d322"
+    ],
+    "Lexington Partners": [],
+    "Vista Equity Partners": [],
+    "Coller Capital": [
+      "d1b646ba3fa9"
+    ],
+    "Citadel": [],
+    "Golub Capital": [],
+    "Neuberger Berman": [
+      "2852d45450e8",
+      "a4fd0603b298"
+    ],
+    "BlackRock": [
+      "89a31dd45a12",
+      "9cef44de3856",
+      "95d68ae69209",
+      "3c1ba21c6c4f"
+    ],
+    "Ares": [
+      "654533344055"
+    ],
+    "Monroe Capital": [
+      "7604b28d970f"
+    ],
+    "Morgan Stanley": [
+      "4a752e279c46"
+    ],
+    "Ardian": [
+      "d6a3600973ac",
+      "15b8b7395aba",
+      "bed1d9836980",
+      "bc742ab874b1",
+      "2e4cd2348397",
+      "a8e8798e8185"
+    ],
+    "Hamilton Lane": [
+      "314bcccd5efe"
+    ],
+    "RedBird": [],
+    "Qatar Insurance Company": [],
+    "Commercial Bank of Qatar": []
+  }
+}
