@@ -6,16 +6,16 @@
       "change_pct": 1.565160326316921
     },
     "Beema": {
-      "price": 4.690000057220459,
-      "change_pct": 1.6691988412019563
+      "price": 4.699999809265137,
+      "change_pct": 0.21321432670949933
     },
     "Blaize": {
-      "price": 0.21220000088214874,
-      "change_pct": 155.66266139596416
+      "price": 0.21199999749660492,
+      "change_pct": 155.4216934524026
     },
     "CVC Capital Partners": {
-      "price": 13.739999771118164,
-      "change_pct": -3.714090186711648
+      "price": 13.760000228881836,
+      "change_pct": 0.1455637416072841
     }
   },
   "valuations": {
@@ -63,114 +63,164 @@
   },
   "items": {
     "SpaceX": [
+      "bcbf79a163b9",
+      "1d03479b46f7",
+      "dbe82f1611b7",
+      "eeeb16a5fde1",
       "2e8a07727bde",
-      "fd9f3638b3b2",
-      "a5f2291955e0",
-      "1ded49bf6508"
+      "ac0aa71f3988"
     ],
     "Beema": [],
     "Blaize": [
+      "9dec806c7acd",
       "8ceb444e2867",
+      "c2a6c9b64b76",
+      "19d30342a8d8",
       "ae6dab29521c"
     ],
     "CVC Capital Partners": [
+      "19f345fda52d",
       "ac4ed35d4a53",
       "33027db877ed",
-      "42b32f88a28b"
+      "42b32f88a28b",
+      "6601b3f9bc15"
     ],
     "Arini Capital Management": [],
     "Deutsche ReGas": [],
     "Figure AI": [],
     "Firefly": [],
-    "AIP": [],
-    "Aligned Data Centers": [],
-    "Altera": [],
+    "AIP": [
+      "48e7374321d5",
+      "cf1121a323a8"
+    ],
+    "Aligned Data Centers": [
+      "c2d2fc0d6414"
+    ],
+    "Altera": [
+      "c987bd913e28"
+    ],
     "Anthropic": [
-      "1a22bab29b35",
-      "248bd7d41a8f"
+      "d42ce9ad66d0",
+      "d3fb01b21a6e",
+      "ba8447ea661e",
+      "0c969968dfac",
+      "bd5394520cc6",
+      "7862b313b9d8"
     ],
     "Binance": [
-      "ba611c698bfb",
-      "618b266b5f5b"
+      "52eeb5b2ffec",
+      "95980f70fe96",
+      "36e962583295",
+      "d62ad5b20744",
+      "1d8e264000c2",
+      "ba611c698bfb"
     ],
     "Campus AI": [],
     "Databricks": [
-      "62ffda6fe952",
-      "cf04b712b777",
-      "2a7814027446",
-      "8ebbaee6a9eb",
-      "5e7f130816f3",
-      "5749ad87ff63"
+      "b3f5d8c622ec",
+      "83a58ee4ef6f",
+      "98937aafa658",
+      "768b1b979eca",
+      "e8e74193cad6",
+      "cf04b712b777"
     ],
     "Isomorphic Labs": [
       "828a8e8b7f6a"
     ],
     "Khazna": [],
     "OpenAI": [
-      "f2b329c85a58",
-      "851ad19d996c",
-      "38f66e56c753",
-      "7129a5ff9999",
-      "1f0737e20ab7"
+      "49486c61a076",
+      "d42ce9ad66d0",
+      "1f0737e20ab7",
+      "e4aa22efcab7",
+      "d49b29043253",
+      "f2b329c85a58"
     ],
-    "SSI": [],
+    "SSI": [
+      "44bdd44cd462"
+    ],
     "TikTok US": [
-      "e3ee8581896b"
+      "8058cf73dd7f",
+      "2d22243f34a0",
+      "12c2f6512d35",
+      "028cc944e1af"
     ],
-    "Vantage Data Centers NA": [],
+    "Vantage Data Centers NA": [
+      "059e8e30ca9e"
+    ],
     "Blackstone": [
+      "3ed17e53b458",
+      "69877ffb0b05",
       "6cba10fa3d41",
       "e7876a96fbda",
       "af98ef9124d6",
-      "f443515f9d10",
-      "b92fe853ad5a",
-      "a8aa1cf55ad5"
+      "f443515f9d10"
     ],
     "Golden Gate Ventures": [],
     "Goldman Sachs": [
       "e03e16a46243",
       "784717e15ae8",
       "77e23d7798de",
-      "ecdcd5e49af1"
+      "ecdcd5e49af1",
+      "fc4af6c7bf39",
+      "174c5508f817"
     ],
     "Blue Owl": [
-      "c3d1f204fd37",
-      "37e2638b10c7"
+      "994681ea52ca",
+      "ee3e853d4f42"
     ],
     "HGGC": [],
     "Lexington Partners": [],
-    "Vista Equity Partners": [],
+    "Vista Equity Partners": [
+      "b7d092cbffc2"
+    ],
     "Coller Capital": [],
     "Citadel": [],
-    "Golub Capital": [],
-    "Neuberger Berman": [],
+    "Golub Capital": [
+      "2a31c2c37a07",
+      "a262f9e13ab5"
+    ],
+    "Neuberger Berman": [
+      "830f4ce7b600"
+    ],
     "BlackRock": [
-      "99133c0842de",
-      "11a3a8ce0581",
-      "a507105b3338",
-      "31480ef5cebd"
+      "972a7d679fb8",
+      "d71488aaf94d",
+      "add49718dc03",
+      "8cd507cd3329",
+      "ceff13e1c45f",
+      "99133c0842de"
     ],
     "Ares": [
+      "c82d57def843",
       "fac670dd63c2"
     ],
     "Monroe Capital": [
       "c00c4e4c6d59",
       "2bd6382d86e3",
+      "2942727ad899",
       "f6d8726ff4f4",
       "18b701d09b4f"
     ],
     "Morgan Stanley": [
+      "fbfabadc81f4",
       "784717e15ae8",
+      "58635b5bebb1",
+      "d9061dc45cad",
       "1c9de9a78137"
     ],
     "Ardian": [
+      "b9146d2afd11",
       "4f054f29049c"
     ],
     "Hamilton Lane": [],
     "RedBird": [
-      "5e4c15104a66"
+      "5e4c15104a66",
+      "aa5434159130"
     ],
-    "Qatar Insurance Company": [],
+    "Qatar Insurance Company": [
+      "7c32d7085af0"
+    ],
     "Commercial Bank of Qatar": []
   }
 }
